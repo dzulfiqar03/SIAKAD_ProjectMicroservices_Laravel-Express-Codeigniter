@@ -1,0 +1,15 @@
+{
+  "name": "siakad",
+  "version": "1.0.0",
+  "description": "Aplikasi Sistem Informasi Akademik",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Muhammad Dzulfiqar",
+  "license": "ISC",
+  "dependencies": {
+    "express-generator": "^4.16.1",
+    "express-handlebars": "^8.0.1"
+  }
+}
